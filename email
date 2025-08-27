@@ -1,0 +1,9 @@
+    gcloud functions deploy saveAndNotify \
+      --gen2 \
+      --runtime=nodejs20 \
+      --region=us-central1 \
+      --source=. \
+      --entry-point=saveAndNotify \
+      --trigger-http \
+      --allow-unauthenticated \
+      --set-env-vars RECIPIENT_EMAIL=fivedatademo@five-startech.com,EMAIL_USER=bhale@five-startech.com,EMAIL_PASS=Abcd1234! 
